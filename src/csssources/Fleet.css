@@ -1,0 +1,39 @@
+.fleet-section {
+  @apply py-20 bg-white;
+}
+
+.fleet-container {
+  @apply max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center;
+}
+
+.fleet-left {
+  @apply flex justify-center;
+}
+
+.fleet-img {
+  @apply w-full rounded-2xl shadow-lg object-cover;
+}
+
+.fleet-right {
+  @apply space-y-5;
+}
+
+.fleet-title {
+  @apply text-3xl font-bold text-gray-900 leading-snug;
+}
+
+.fleet-title span {
+  @apply text-blue-600;
+}
+
+.fleet-desc {
+  @apply text-gray-600 text-base leading-relaxed;
+}
+
+.fleet-list {
+  @apply text-gray-700 text-sm space-y-2;
+}
+
+.fleet-btn {
+  @apply bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition;
+}

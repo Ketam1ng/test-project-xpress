@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #004aad;
+  --accent: #fdba74;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  @apply bg-slate-50 text-slate-900 font-sans;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4 {
+  @apply font-heading text-slate-800;
+}
+
+/* Buttons */
+.btn-primary {
+  @apply bg-primary text-white px-6 py-3 rounded-md font-medium transition-all duration-300;
+}
+.btn-outline {
+  @apply border border-primary text-primary px-4 py-2 rounded-md;
+}
+
+/* Card */
+.card {
+  @apply bg-white dark:bg-slate-800 rounded-xl p-6 shadow transition-all;
+}
+.card:hover {
+  @apply shadow-lg scale-[1.02];
+}
+
+/* Header */
+.header-link {
+  @apply hover:text-primary;
+}
+
+/* Form */
+input,
+textarea {
+  @apply border border-slate-300 dark:border-slate-700 p-3 rounded-md w-full bg-transparent;
+}
+
+/* Small helpers */
+.container {
+  @apply max-w-7xl mx-auto px-6;
+}
